@@ -4,99 +4,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adil — Портфолио разработчика</title>
+    <meta name="description" content="Портфолио начинающего веб-разработчика Adil">
+    <title>Adil.dev — Моё портфолио</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="hero">
-    <nav class="navbar">
-        <a href="#" class="logo">Adil.dev</a>
-        <div class="nav-links">
-            <a href="#about">Обо мне</a>
-            <a href="#skills">Навыки</a>
-            <a href="#projects">Проекты</a>
-            <a href="#contacts">Контакты</a>
-        </div>
-    </nav>
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Adil<span>.dev</span></a>
 
-    <div class="hero-content">
-        <p class="subtitle">ПРИВЕТ! Я НАЧИНАЮЩИЙ РАЗРАБОТЧИК</p>
-        <h1>Создаю сайты<br>и изучаю технологии</h1>
-        <p>Меня интересует веб-разработка, дизайн
-        и создание полезных приложений.</p>
-        <a href="#projects" class="main-button">Мои проекты ↓</a>
-    </div>
-</header>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
-    <section id="about" class="section">
-        <p class="section-label">ЗНАКОМСТВО</p>
-        <h2>Обо мне</h2>
-        <p class="about-text">
-            Я изучаю программирование и веб-разработку.
-            Создаю сайты, работаю с HTML, CSS и JavaScript,
-            осваиваю современные инструменты разработчика.
-            Постоянно учусь новому и совершенствую свои навыки.
-        </p>
-    </section>
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <p class="greeting">Привет! Меня зовут Adil</p>
+                <h1>Я начинающий <span>веб-разработчик</span></h1>
+                <p class="hero-description">
+                    Создаю современные сайты, изучаю программирование
+                    и развиваюсь в сфере веб-технологий.
+                </p>
+                <a href="#projects" class="button">Мои проекты</a>
+            </div>
 
-    <section id="skills" class="section">
-        <p class="section-label">МОИ ВОЗМОЖНОСТИ</p>
-        <h2>Навыки</h2>
-        <div class="skills">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>Figma</span>
-            <span>VS Code</span>
-        </div>
-    </section>
+            <div class="hero-card">
+                <div class="avatar">A</div>
+                <h2>Adil</h2>
+                <p>Frontend Developer</p>
+                <div class="status">
+                    <span></span> Открыт к новым знаниям
+                </div>
+            </div>
+        </section>
 
-    <section id="projects" class="section">
-        <p class="section-label">МОИ РАБОТЫ</p>
-        <h2>Учебные проекты</h2>
+        <section class="section container" id="about">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-card">
+                <p class="about-text">
+                    Я начинающий веб-разработчик, который увлекается
+                    созданием современных сайтов и интерактивных приложений.
+                    Изучаю новые технологии, развиваю навыки программирования
+                    и стремлюсь создавать качественные цифровые продукты.
+                </p>
+            </div>
+        </section>
 
-        <div class="projects">
-            <article class="project">
-                <span class="project-number">01</span>
-                <h3>Bloom Studio</h3>
-                <p>Сайт цветочной студии с адаптивным дизайном.</p>
-                <span class="tag">HTML · CSS</span>
-            </article>
+        <section class="section container" id="skills">
+            <h2 class="section-title">Мои навыки</h2>
 
-            <article class="project">
-                <span class="project-number">02</span>
-                <h3>Pink Guess</h3>
-                <p>Интерактивная игра на угадывание числа.</p>
-                <span class="tag">JavaScript</span>
-            </article>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">🌐</span>
+                    <h3>HTML5</h3>
+                    <p>Структура веб-страниц</p>
+                </div>
 
-            <article class="project">
-                <span class="project-number">03</span>
-                <h3>Pink Calculator</h3>
-                <p>Калькулятор с историей вычислений.</p>
-                <span class="tag">HTML · CSS · JS</span>
-            </article>
+                <div class="skill-card">
+                    <span class="skill-icon">🎨</span>
+                    <h3>CSS3</h3>
+                    <p>Стилизация и адаптивность</p>
+                </div>
 
-            <article class="project">
-                <span class="project-number">04</span>
-                <h3>To-Do List</h3>
-                <p>Приложение для управления списком задач.</p>
-                <span class="tag">JavaScript · DOM</span>
-            </article>
-        </div>
-    </section>
-</main>
+                <div class="skill-card">
+                    <span class="skill-icon">⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Интерактивность сайтов</p>
+                </div>
 
-<footer id="contacts">
-    <h2>Свяжитесь со мной</h2>
-    <p>Спасибо за просмотр моего портфолио!</p>
-    <a href="https://github.com/" target="_blank">Мой GitHub</a>
-    <p class="copyright">© 2026 Adil. Все права защищены.</p>
-</footer>
+                <div class="skill-card">
+                    <span class="skill-icon">🔧</span>
+                    <h3>Git</h3>
+                    <p>Контроль версий</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🐙</span>
+                    <h3>GitHub</h3>
+                    <p>Хранение проектов</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🖌️</span>
+                    <h3>Figma</h3>
+                    <p>Создание дизайна</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="projects">
+            <h2 class="section-title">Мои проекты</h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <h3>Bloom Studio</h3>
+                    <p>
+                        Сайт цветочной студии с современным дизайном
+                        и адаптивной версткой.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <h3>Pink Guess</h3>
+                    <p>
+                        Игра, в которой необходимо угадать
+                        случайное загаданное число.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <h3>Pink Calculator</h3>
+                    <p>
+                        Калькулятор с математическими операциями
+                        и историей вычислений.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">04</div>
+                    <h3>To-Do List</h3>
+                    <p>
+                        Приложение для создания задач,
+                        управления списком дел и отметки выполнения.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="contacts">
+            <h2 class="section-title">Контакты</h2>
+
+            <div class="contact-card">
+                <p>
+                    Спасибо за посещение моего портфолио!
+                    Буду рад новым знакомствам и интересным проектам.
+                </p>
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer" class="button">
+                    Мой GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Adil.dev. Все права защищены.</p>
+        <p>Создано с помощью HTML и CSS</p>
+    </footer>
 
 </body>
 </html>
