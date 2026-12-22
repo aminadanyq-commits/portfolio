@@ -42,3 +42,6 @@ Adil
 ## Запуск проекта
 
 Откройте файл index.html в браузере или запустите его через расширение Live Server в Visual Studio Code.
+## Ссылка на сайт
+
+https://aminadanyq-commits.github.io/portfolio/
